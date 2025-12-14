@@ -1,0 +1,108 @@
+body {
+    background-color: #FFC4C4;
+    color: #850E35; 
+}
+.navbar a {
+    font-size: 20px;
+    color: #850E35;
+    text-decoration: none;
+    padding: 15px;
+}
+.navbar a:hover {
+    color: #FCF5EE;
+    background-color: #850E35;
+}
+#main-content {
+    display: flex;
+    max-width: 1100px;
+}
+.left-column {
+    Flex: 1;
+    width: 50%;
+}
+.right-column {
+    Flex: 2;
+    width: 50%;
+    padding: 15px;
+}
+#home img {
+    width: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+#home h2 {
+    font-weight: bold;
+    text-align: center;
+}
+.job-title {
+    color: #EE6983;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 20px;
+}
+.contact p {
+    font-style: italic;
+}
+.skills {
+    padding: 2px 8px;
+    background-color: #850E35;
+    border-radius: 10px;
+    color: #FCF5EE;
+}
+#about p {
+    line-height: 1.5;
+    text-align: justify;
+    margin: 10px;
+}
+#about dl {
+    line-height: 1.15;
+    margin: 5px;
+}
+.message-form textarea {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid;
+    border-color: #850E35;
+}
+.message-form input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid;
+    border-color: #850E35;
+}
+.message-form input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid;
+    border-color: #850E35;
+}
+.message-form input[type="submit"] {
+    width: 100%;
+    padding: 10px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: #850E35;
+    color: #FCF5EE;
+    transition: background-color 0.3s;
+}
+.message-form input[type="submit"]:hover {
+    background-color: #EE6983;
+}
+.message-form p {
+    font-weight: bold;
+    font-size: 20px;
+}
+#footer {
+    background-color: #850E35;
+    padding: 5px;
+    color: #FCF5EE;
+    text-align: center;
+}
+
+

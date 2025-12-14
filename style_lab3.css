@@ -1,0 +1,151 @@
+body {
+    background-color: #EE6983;
+    color: #FCF5EE; 
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.dark-mode {
+  background-color: #850E35;
+  color: #FCF5EE;
+}
+
+.navbar {
+    color: #FCF5EE;
+    text-align: center;
+    padding: 15px 20px;
+}
+
+.navbar a {
+    color: #FCF5EE;
+    font-size: 20px;
+    text-decoration: none;
+    padding: 5px;
+    border-right-style: solid;
+    border-color: #FCF5EE;
+}
+.navbar a:hover {
+    color: #FFC4C4;
+}
+
+#themeBtn {
+    background-color: #B03052;
+    color: #FCF5EE;
+    border: 1px solid #FCF5EE;
+    padding: 5px;
+}
+
+#main-content {
+    display: flex;
+    justify-content: center;
+    max-width: 1000px;
+    margin: 0 auto; 
+    background-color: #B03052;
+    border-radius: 10px;
+}
+
+.leftColumn {
+    flex: 1;
+    width: 50%;
+    padding: 15px;
+}
+
+.rightColumn {
+    flex: 2;
+    width: 50%;
+    padding: 15px;
+}
+
+.home {
+    font-weight: bold;
+    text-align: center;
+    padding: 8px;
+    background-color: #850E35;
+    border-radius: 10px;
+}
+
+#idPicture {
+    width: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border: solid #EE6983;
+}
+
+#jobTitle {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+#editJobBtn {
+    background-color: #D76C82;
+    color: #FCF5EE;
+    border: 1px solid #FCF5EE;
+    padding: 5px;
+}
+
+.contact {
+    padding: 2px 8px;
+    background-color: #850E35;
+    border-radius: 10px;
+    color: #FCF5EE;
+}
+
+#toggleSkillsBtn {
+    background-color: #D76C82;
+    color: #FCF5EE;
+    border: 1px solid #FCF5EE;
+    padding: 5px;
+    margin-bottom: 5px;
+}
+
+#skillsSection {
+    padding: 2px 8px;
+    background-color: #850E35;
+    border-radius: 10px;
+    color: #FCF5EE;
+}
+
+
+#about p {
+    line-height: 1.5;
+    text-align: justify;
+    margin: 10px;
+}
+#about dl {
+    line-height: 1.15;
+    margin: 5px;
+}
+
+.message-form input[type="text"],
+.message-form input[type="email"],
+.message-form textarea {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid #850E35;
+}
+
+.message-form input[type="submit"] {
+    width: 100%;
+    padding: 10px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: #850E35;
+    color: #FCF5EE;
+    transition: background-color 0.3s;
+}
+.message-form input[type="submit"]:hover {
+    background-color: #EE6983;
+}
+.message-form p {
+    font-weight: bold;
+    font-size: 20px;
+}
+#footer {
+    background-color: #850E35;
+    padding: 5px;
+    color: #FCF5EE;
+    text-align: center;
+}

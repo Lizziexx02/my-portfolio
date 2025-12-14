@@ -1,0 +1,128 @@
+body {
+    background-color: #EE6983;
+    color: #FCF5EE; 
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.dark-mode {
+  background-color: #850E35;
+  color: #FCF5EE;
+}
+
+.navbar {
+    color: #FCF5EE;
+    text-align: center;
+    padding: 15px 20px;
+}
+
+.navbar a {
+    color: #FCF5EE;
+    font-size: 20px;
+    text-decoration: none;
+    padding: 5px;
+    border-right-style: solid;
+    border-color: #FCF5EE;
+}
+.navbar a:hover {
+    color: #FFC4C4;
+}
+
+#themeBtn {
+    background-color: #B03052;
+    color: #FCF5EE;
+    border: 1px solid #FCF5EE;
+    padding: 5px;
+}
+
+#main-content {
+    display: flex;
+    justify-content: center;
+    max-width: 1000px;
+    margin: 0 auto; 
+    background-color: #B03052;
+    border-radius: 10px;
+}
+
+.leftColumn {
+    flex: 1;
+    width: 50%;
+    padding: 15px;
+}
+
+.rightColumn {
+    flex: 2;
+    width: 50%;
+    padding: 15px;
+}
+
+#welcome {
+    display: block;
+    text-align: center;
+    font-size: 45px;
+    animation: bounce 0.8s ease;
+}
+
+@keyframes bounce {
+    0%   { transform: translateY(0); }
+    30%  { transform: translateY(-20px); }
+    60%  { transform: translateY(0); }
+    80%  { transform: translateY(-10px); }
+    100% { transform: translateY(0); }
+}
+
+.container {
+    padding: 2rem;
+}
+
+.slider-wrapper {
+    position: relative;
+    max-width: 48rem;
+    margin: 0 auto;
+}
+
+.slider{
+    display: flex;
+    aspect-ratio: 16 / 9;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    box-shadow: 0 1.5rem 3rem -0.75rem hsla(0, 0%, 0%, 0.25);
+    border-radius: 0.5rem;
+}
+
+.slider img {
+    flex: 1 0 100%;
+    scroll-snap-align: start;
+    object-fit: cover;
+}
+
+.slider-nav {
+    display: flex;
+    column-gap: 1rem;
+    position: absolute;
+    bottom: 1.25rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1;
+}
+
+.slider-nav a {
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 50%;
+    background-color: #fff;
+    opacity: 0.75;
+    transition: opacity ease 250ms;
+}
+
+.slider-nav a:hover {
+    opacity: 1;
+}
+
+#footer {
+    background-color: #B03052;
+    padding: 5px;
+    color: #FCF5EE;
+    text-align: center;
+}
